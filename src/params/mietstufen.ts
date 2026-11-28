@@ -1,0 +1,160 @@
+import type { Mietstufe } from "./rechtsstand";
+
+export interface OrtMietstufe {
+  ort: string;
+  land: string;
+  stufe: Mietstufe;
+}
+
+/**
+ * Kuratierte Auswahl großer und mittelgroßer Städte sowie typischer Referenzregionen
+ * nach Anlage zu § 1 Abs. 3 WoGV (Wohngeldverordnung, Stand 2025/2026).
+ */
+export const ORTE_MIETSTUFEN: OrtMietstufe[] = [
+  // Mietstufe VII
+  { ort: "München", land: "BY", stufe: 7 },
+  { ort: "Germering", land: "BY", stufe: 7 },
+  { ort: "Dachau", land: "BY", stufe: 7 },
+  { ort: "Freising", land: "BY", stufe: 7 },
+  { ort: "Starnberg", land: "BY", stufe: 7 },
+  { ort: "Fürstenfeldbruck", land: "BY", stufe: 7 },
+  { ort: "Unterschleißheim", land: "BY", stufe: 7 },
+  // Mietstufe VI
+  { ort: "Frankfurt am Main", land: "HE", stufe: 6 },
+  { ort: "Hamburg", land: "HH", stufe: 6 },
+  { ort: "Stuttgart", land: "BW", stufe: 6 },
+  { ort: "Freiburg im Breisgau", land: "BW", stufe: 6 },
+  { ort: "Heidelberg", land: "BW", stufe: 6 },
+  { ort: "Tübingen", land: "BW", stufe: 6 },
+  { ort: "Konstanz", land: "BW", stufe: 6 },
+  { ort: "Darmstadt", land: "HE", stufe: 6 },
+  { ort: "Ingolstadt", land: "BY", stufe: 6 },
+  { ort: "Bad Homburg vor der Höhe", land: "HE", stufe: 6 },
+  { ort: "Oberursel (Taunus)", land: "HE", stufe: 6 },
+  { ort: "Eschborn", land: "HE", stufe: 6 },
+  { ort: "Böblingen", land: "BW", stufe: 6 },
+  { ort: "Sindelfingen", land: "BW", stufe: 6 },
+  { ort: "Esslingen am Neckar", land: "BW", stufe: 6 },
+  { ort: "Ludwigsburg", land: "BW", stufe: 6 },
+  { ort: "Rosenheim", land: "BY", stufe: 6 },
+  { ort: "Landshut", land: "BY", stufe: 6 },
+  // Mietstufe V
+  { ort: "Berlin", land: "BE", stufe: 5 },
+  { ort: "Köln", land: "NW", stufe: 5 },
+  { ort: "Düsseldorf", land: "NW", stufe: 5 },
+  { ort: "Bonn", land: "NW", stufe: 5 },
+  { ort: "Münster", land: "NW", stufe: 5 },
+  { ort: "Potsdam", land: "BB", stufe: 5 },
+  { ort: "Wiesbaden", land: "HE", stufe: 5 },
+  { ort: "Mainz", land: "RP", stufe: 5 },
+  { ort: "Offenbach am Main", land: "HE", stufe: 5 },
+  { ort: "Karlsruhe", land: "BW", stufe: 5 },
+  { ort: "Mannheim", land: "BW", stufe: 5 },
+  { ort: "Ulm", land: "BW", stufe: 5 },
+  { ort: "Reutlingen", land: "BW", stufe: 5 },
+  { ort: "Heilbronn", land: "BW", stufe: 5 },
+  { ort: "Augsburg", land: "BY", stufe: 5 },
+  { ort: "Regensburg", land: "BY", stufe: 5 },
+  { ort: "Erlangen", land: "BY", stufe: 5 },
+  { ort: "Fürth", land: "BY", stufe: 5 },
+  { ort: "Kempten (Allgäu)", land: "BY", stufe: 5 },
+  { ort: "Friedrichshafen", land: "BW", stufe: 5 },
+  { ort: "Hanau", land: "HE", stufe: 5 },
+  { ort: "Marburg", land: "HE", stufe: 5 },
+  { ort: "Lüneburg", land: "NI", stufe: 5 },
+  { ort: "Norderstedt", land: "SH", stufe: 5 },
+  // Mietstufe IV
+  { ort: "Nürnberg", land: "BY", stufe: 4 },
+  { ort: "Würzburg", land: "BY", stufe: 4 },
+  { ort: "Bamberg", land: "BY", stufe: 4 },
+  { ort: "Aschaffenburg", land: "BY", stufe: 4 },
+  { ort: "Passau", land: "BY", stufe: 4 },
+  { ort: "Bremen", land: "HB", stufe: 4 },
+  { ort: "Hannover", land: "NI", stufe: 4 },
+  { ort: "Göttingen", land: "NI", stufe: 4 },
+  { ort: "Oldenburg", land: "NI", stufe: 4 },
+  { ort: "Wolfsburg", land: "NI", stufe: 4 },
+  { ort: "Aachen", land: "NW", stufe: 4 },
+  { ort: "Leverkusen", land: "NW", stufe: 4 },
+  { ort: "Neuss", land: "NW", stufe: 4 },
+  { ort: "Paderborn", land: "NW", stufe: 4 },
+  { ort: "Kiel", land: "SH", stufe: 4 },
+  { ort: "Lübeck", land: "SH", stufe: 4 },
+  { ort: "Rostock", land: "MV", stufe: 4 },
+  { ort: "Jena", land: "TH", stufe: 4 },
+  { ort: "Trier", land: "RP", stufe: 4 },
+  { ort: "Ludwigshafen am Rhein", land: "RP", stufe: 4 },
+  { ort: "Gießen", land: "HE", stufe: 4 },
+  { ort: "Pforzheim", land: "BW", stufe: 4 },
+  { ort: "Offenburg", land: "BW", stufe: 4 },
+  { ort: "Baden-Baden", land: "BW", stufe: 4 },
+  // Mietstufe III
+  { ort: "Leipzig", land: "SN", stufe: 3 },
+  { ort: "Dresden", land: "SN", stufe: 3 },
+  { ort: "Erfurt", land: "TH", stufe: 3 },
+  { ort: "Weimar", land: "TH", stufe: 3 },
+  { ort: "Schwerin", land: "MV", stufe: 3 },
+  { ort: "Greifswald", land: "MV", stufe: 3 },
+  { ort: "Dortmund", land: "NW", stufe: 3 },
+  { ort: "Essen", land: "NW", stufe: 3 },
+  { ort: "Bochum", land: "NW", stufe: 3 },
+  { ort: "Wuppertal", land: "NW", stufe: 3 },
+  { ort: "Bielefeld", land: "NW", stufe: 3 },
+  { ort: "Duisburg", land: "NW", stufe: 3 },
+  { ort: "Mönchengladbach", land: "NW", stufe: 3 },
+  { ort: "Krefeld", land: "NW", stufe: 3 },
+  { ort: "Oberhausen", land: "NW", stufe: 3 },
+  { ort: "Solingen", land: "NW", stufe: 3 },
+  { ort: "Mülheim an der Ruhr", land: "NW", stufe: 3 },
+  { ort: "Siegen", land: "NW", stufe: 3 },
+  { ort: "Braunschweig", land: "NI", stufe: 3 },
+  { ort: "Osnabrück", land: "NI", stufe: 3 },
+  { ort: "Hildesheim", land: "NI", stufe: 3 },
+  { ort: "Kassel", land: "HE", stufe: 3 },
+  { ort: "Fulda", land: "HE", stufe: 3 },
+  { ort: "Koblenz", land: "RP", stufe: 3 },
+  { ort: "Kaiserslautern", land: "RP", stufe: 3 },
+  { ort: "Saarbrücken", land: "SL", stufe: 3 },
+  { ort: "Flensburg", land: "SH", stufe: 3 },
+  { ort: "Bayreuth", land: "BY", stufe: 3 },
+  { ort: "Schweinfurt", land: "BY", stufe: 3 },
+  // Mietstufe II
+  { ort: "Magdeburg", land: "ST", stufe: 2 },
+  { ort: "Halle (Saale)", land: "ST", stufe: 2 },
+  { ort: "Cottbus", land: "BB", stufe: 2 },
+  { ort: "Brandenburg an der Havel", land: "BB", stufe: 2 },
+  { ort: "Frankfurt (Oder)", land: "BB", stufe: 2 },
+  { ort: "Gelsenkirchen", land: "NW", stufe: 2 },
+  { ort: "Hagen", land: "NW", stufe: 2 },
+  { ort: "Hamm", land: "NW", stufe: 2 },
+  { ort: "Herne", land: "NW", stufe: 2 },
+  { ort: "Bottrop", land: "NW", stufe: 2 },
+  { ort: "Remscheid", land: "NW", stufe: 2 },
+  { ort: "Bremerhaven", land: "HB", stufe: 2 },
+  { ort: "Salzgitter", land: "NI", stufe: 2 },
+  { ort: "Wilhelmshaven", land: "NI", stufe: 2 },
+  { ort: "Neubrandenburg", land: "MV", stufe: 2 },
+  { ort: "Stralsund", land: "MV", stufe: 2 },
+  { ort: "Gera", land: "TH", stufe: 2 },
+  { ort: "Hof", land: "BY", stufe: 2 },
+  // Mietstufe I
+  { ort: "Chemnitz", land: "SN", stufe: 1 },
+  { ort: "Zwickau", land: "SN", stufe: 1 },
+  { ort: "Plauen", land: "SN", stufe: 1 },
+  { ort: "Görlitz", land: "SN", stufe: 1 },
+  { ort: "Dessau-Roßlau", land: "ST", stufe: 1 },
+  { ort: "Suhl", land: "TH", stufe: 1 },
+  { ort: "Pirmasens", land: "RP", stufe: 1 },
+  { ort: "Zweibrücken", land: "RP", stufe: 1 },
+  { ort: "Ländlicher Raum (Mietstufe I)", land: "DE", stufe: 1 },
+];
+
+export function findeOrtMietstufe(eingabe: string): OrtMietstufe | undefined {
+  const q = eingabe.trim().toLowerCase();
+  if (!q) return undefined;
+  return (
+    ORTE_MIETSTUFEN.find((o) => o.ort.toLowerCase() === q) ??
+    ORTE_MIETSTUFEN.find((o) => `${o.ort} (${o.land})`.toLowerCase() === q) ??
+    ORTE_MIETSTUFEN.find((o) => o.ort.toLowerCase().startsWith(q))
+  );
+}

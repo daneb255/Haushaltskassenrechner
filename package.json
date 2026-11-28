@@ -1,0 +1,48 @@
+{
+  "name": "haushaltskassenrechner",
+  "version": "1.0.0",
+  "description": "Interaktiver Open-Source-Haushaltskassenrechner 2026 für Paare, Alleinerziehende und Singles: Netto, Kindergeld, Kinderzuschlag, Wohngeld, Grundsicherung (SGB II) und Transferentzugsrate.",
+  "license": "MIT",
+  "homepage": "https://daneb255.github.io/Haushaltskassenrechner/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/daneb255/Haushaltskassenrechner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/daneb255/Haushaltskassenrechner/issues"
+  },
+  "keywords": [
+    "haushaltskassenrechner",
+    "transferentzugsrate",
+    "wohngeld",
+    "kinderzuschlag",
+    "grundsicherung",
+    "buergergeld",
+    "lohnsteuer",
+    "sozialabgaben",
+    "deutschland",
+    "2026"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:client": "vite build",
+    "build:ssr": "vite build --ssr src/entry-server.tsx --outDir dist-ssr",
+    "build": "tsc -b && npm run build:client && npm run build:ssr && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^5.6.3",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.2"
+  }
+}
